@@ -1,0 +1,4 @@
+Comparison,Matched_Observations,Mean_Improvement,Median_Improvement,Wins,Losses,Ties,Improvement_Rate_Percent
+Baseline_vs_Exposure_Aware,42,-0.011024,-0.056752,19,23,0,45.24
+Exposure_Aware_vs_Synchronisation_Aware,42,-0.576435,-0.005223,20,22,0,47.62
+Exposure_Aware_vs_Family_Aware,42,-0.818589,-0.341608,19,23,0,45.24

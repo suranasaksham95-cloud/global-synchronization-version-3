@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+frontend/.env.local
+backend/.env
+
+# Local backups, extracted bundle duplicates & generated archives
+backups/
+GSR_Intelligence_Evidence_Bundle/
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

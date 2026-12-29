@@ -1,0 +1,61 @@
+Sector,Indicator_Key,Indicator_Code,Country,Country_Name,Available_Years,Missing_Years,Coverage_Percent,First_Year,Last_Year
+Agriculture,Agriculture_Value_Added_ConstLCU,NV.AGR.TOTL.KN,IND,India,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Value_Added_ConstLCU,NV.AGR.TOTL.KN,JPN,Japan,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Value_Added_ConstLCU,NV.AGR.TOTL.KN,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Value_Added_ConstLCU,NV.AGR.TOTL.KN,CHN,China,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Value_Added_ConstLCU,NV.AGR.TOTL.KN,USA,United States,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Pct_GDP,NV.AGR.TOTL.ZS,IND,India,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Pct_GDP,NV.AGR.TOTL.ZS,JPN,Japan,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Pct_GDP,NV.AGR.TOTL.ZS,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Pct_GDP,NV.AGR.TOTL.ZS,CHN,China,25,0,100.0,2000.0,2024.0
+Agriculture,Agriculture_Pct_GDP,NV.AGR.TOTL.ZS,USA,United States,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Value_Added_ConstLCU,NV.IND.MANF.KN,IND,India,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Value_Added_ConstLCU,NV.IND.MANF.KN,JPN,Japan,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Value_Added_ConstLCU,NV.IND.MANF.KN,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Value_Added_ConstLCU,NV.IND.MANF.KN,CHN,China,0,25,0.0,,
+Manufacturing,Manufacturing_Value_Added_ConstLCU,NV.IND.MANF.KN,USA,United States,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Pct_GDP,NV.IND.MANF.ZS,IND,India,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Pct_GDP,NV.IND.MANF.ZS,JPN,Japan,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Pct_GDP,NV.IND.MANF.ZS,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+Manufacturing,Manufacturing_Pct_GDP,NV.IND.MANF.ZS,CHN,China,21,4,84.0,2004.0,2024.0
+Manufacturing,Manufacturing_Pct_GDP,NV.IND.MANF.ZS,USA,United States,25,0,100.0,2000.0,2024.0
+Transportation,Transport_Air_Passengers,IS.AIR.PSGR,IND,India,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Passengers,IS.AIR.PSGR,JPN,Japan,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Passengers,IS.AIR.PSGR,ZAF,South Africa,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Passengers,IS.AIR.PSGR,CHN,China,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Passengers,IS.AIR.PSGR,USA,United States,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Freight_MTKM,IS.AIR.GOOD.MT.K1,IND,India,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Freight_MTKM,IS.AIR.GOOD.MT.K1,JPN,Japan,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Freight_MTKM,IS.AIR.GOOD.MT.K1,ZAF,South Africa,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Freight_MTKM,IS.AIR.GOOD.MT.K1,CHN,China,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Air_Freight_MTKM,IS.AIR.GOOD.MT.K1,USA,United States,24,1,96.0,2000.0,2023.0
+Transportation,Transport_Value_Added_ConstLCU_Check,NV.SRV.TRAN.KN,IND,India,0,25,0.0,,
+Transportation,Transport_Value_Added_ConstLCU_Check,NV.SRV.TRAN.KN,JPN,Japan,0,25,0.0,,
+Transportation,Transport_Value_Added_ConstLCU_Check,NV.SRV.TRAN.KN,ZAF,South Africa,0,25,0.0,,
+Transportation,Transport_Value_Added_ConstLCU_Check,NV.SRV.TRAN.KN,CHN,China,0,25,0.0,,
+Transportation,Transport_Value_Added_ConstLCU_Check,NV.SRV.TRAN.KN,USA,United States,0,25,0.0,,
+Electricity & Energy,Energy_Net_Imports_Pct,EG.IMP.CONS.ZS,IND,India,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Energy_Net_Imports_Pct,EG.IMP.CONS.ZS,JPN,Japan,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Energy_Net_Imports_Pct,EG.IMP.CONS.ZS,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Energy_Net_Imports_Pct,EG.IMP.CONS.ZS,CHN,China,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Energy_Net_Imports_Pct,EG.IMP.CONS.ZS,USA,United States,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Electricity_Consumption_kWh_PerCapita,EG.USE.ELEC.KH.PC,IND,India,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Electricity_Consumption_kWh_PerCapita,EG.USE.ELEC.KH.PC,JPN,Japan,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Electricity_Consumption_kWh_PerCapita,EG.USE.ELEC.KH.PC,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Electricity_Consumption_kWh_PerCapita,EG.USE.ELEC.KH.PC,CHN,China,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Electricity_Consumption_kWh_PerCapita,EG.USE.ELEC.KH.PC,USA,United States,25,0,100.0,2000.0,2024.0
+Electricity & Energy,Renewable_Electricity_Output_Pct,EG.ELC.RNEW.ZS,IND,India,22,3,88.0,2000.0,2021.0
+Electricity & Energy,Renewable_Electricity_Output_Pct,EG.ELC.RNEW.ZS,JPN,Japan,22,3,88.0,2000.0,2021.0
+Electricity & Energy,Renewable_Electricity_Output_Pct,EG.ELC.RNEW.ZS,ZAF,South Africa,22,3,88.0,2000.0,2021.0
+Electricity & Energy,Renewable_Electricity_Output_Pct,EG.ELC.RNEW.ZS,CHN,China,22,3,88.0,2000.0,2021.0
+Electricity & Energy,Renewable_Electricity_Output_Pct,EG.ELC.RNEW.ZS,USA,United States,22,3,88.0,2000.0,2021.0
+ICT,ICT_Internet_Users_Pct,IT.NET.USER.ZS,IND,India,25,0,100.0,2000.0,2024.0
+ICT,ICT_Internet_Users_Pct,IT.NET.USER.ZS,JPN,Japan,25,0,100.0,2000.0,2024.0
+ICT,ICT_Internet_Users_Pct,IT.NET.USER.ZS,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+ICT,ICT_Internet_Users_Pct,IT.NET.USER.ZS,CHN,China,25,0,100.0,2000.0,2024.0
+ICT,ICT_Internet_Users_Pct,IT.NET.USER.ZS,USA,United States,25,0,100.0,2000.0,2024.0
+ICT,ICT_Mobile_Subscriptions_Per100,IT.CEL.SETS.P2,IND,India,25,0,100.0,2000.0,2024.0
+ICT,ICT_Mobile_Subscriptions_Per100,IT.CEL.SETS.P2,JPN,Japan,24,1,96.0,2000.0,2023.0
+ICT,ICT_Mobile_Subscriptions_Per100,IT.CEL.SETS.P2,ZAF,South Africa,25,0,100.0,2000.0,2024.0
+ICT,ICT_Mobile_Subscriptions_Per100,IT.CEL.SETS.P2,CHN,China,25,0,100.0,2000.0,2024.0
+ICT,ICT_Mobile_Subscriptions_Per100,IT.CEL.SETS.P2,USA,United States,25,0,100.0,2000.0,2024.0

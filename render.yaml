@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: gsr-intelligence-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: GSR_ENV
+        value: production
+      - key: GSR_DATA_ROOT
+        value: .
+      - key: GSR_RATE_LIMIT_PER_MINUTE
+        value: "120"
+      - key: GSR_ALLOWED_ORIGINS
+        sync: false

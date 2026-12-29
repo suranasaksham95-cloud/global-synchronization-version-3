@@ -1,0 +1,7 @@
+Study,Model,Test_Observations,MAE,RMSE,Mean_Error
+Synchronisation_Aware_Study,Baseline,42,4.15191,5.624,-1.36868
+Synchronisation_Aware_Study,Exposure_Aware,42,4.16293,5.5827,-1.4093
+Synchronisation_Aware_Study,Synchronisation_Aware,42,4.73937,6.18439,-0.56626
+Family_Aware_Study,Baseline,42,4.15191,5.624,-1.36868
+Family_Aware_Study,Exposure_Aware,42,4.16293,5.5827,-1.4093
+Family_Aware_Study,Family_Aware,42,4.98152,6.74059,-2.8594

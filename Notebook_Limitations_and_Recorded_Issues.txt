@@ -1,0 +1,21 @@
+GSR NOTEBOOK LIMITATIONS AND RECORDED ISSUES
+
+A. Recorded technical issue / warning
+- The early workbook read initially treated the first row as column headers, producing incorrect column names and an initial shape display of (801, 72).
+- The notebook then explicitly corrected the workbook structure by taking commodity names from row 4 and data from row 6 onward. The corrected raw dataset was (803, 72).
+- The cleaning cell emitted a pandas FutureWarning about downcasting behaviour in Series.replace(). The cell completed successfully and saved the cleaned data. This is a deprecation/compatibility warning, not a recorded fatal runtime error.
+- The saved notebook contains no output_type='error' traceback cells. This means no uncaught Python exception is preserved in the saved outputs; it does not prove no transient errors ever occurred during live Colab work.
+
+B. Research / modelling limitations
+- Economic modelling dataset: 69 rows = 3 countries × 23 years (2002–2024).
+- Chronological test set: 21 country-year rows (2018–2024); sector evaluation gives 42 records per model (two sectors).
+- The current model evaluates Agriculture and Manufacturing only. Transportation appears in initial project configuration but is not a model target in the final reported experiments.
+- Overall advanced-model MAE is higher than baseline MAE in both the synchronisation and family-aware comparisons.
+- Sector-level results differ: synchronisation-aware slightly lowers Agriculture MAE but worsens Manufacturing MAE; family-aware worsens Agriculture MAE but lowers Manufacturing MAE.
+- These are predictive/observational analyses, not causal proof. Small test sample and only three countries limit generalisation.
+- GSR definitions vary by analysis stage: six-market score; four-bucket family-balanced monthly score (Oil, Natural Gas, Coal, LNG); and three-family annual features (Oil, Natural Gas, Coal, with LNG grouped into Natural Gas). Explain these as separate constructions and define clearly in the paper.
+- Historical monthly energy data cover 1960–2026 overall, but the six-market model-focused monthly dataset is 514 observations from February 1984–November 2026 because of common data availability.
+- The notebook's early full-sample thresholds and later training-only thresholds are different. Use training-only thresholds for held-out evaluation and label exploratory full-sample analyses separately.
+
+C. What the screenshots show
+Each PNG is rendered directly from the saved .ipynb cell source and stored execution output. They are evidence extracts from the notebook, not fabricated data. They are not original desktop screenshots of the Colab interface.

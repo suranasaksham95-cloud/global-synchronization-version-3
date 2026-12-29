@@ -1,0 +1,47 @@
+GSR INTELLIGENCE — ANTIGRAVITY PROJECT INSTRUCTIONS
+
+You are working from the supplied GSR source package. Begin by reading:
+1. ../01_original_research/GLOBAL_SYNICRONIZATION_RISK_.ipynb (authoritative original notebook)
+2. ../01_original_research/GSR_notebook_source_reference.py (readable cell-by-cell source export; reference only, not a runnable script)
+3. ../02_experimental_evidence/README.txt
+4. ../02_experimental_evidence/Notebook_Limitations_and_Recorded_Issues.txt
+5. The CSV evidence tables and research documents.
+
+IMPORTANT SOURCE-OF-TRUTH RULES
+- Preserve the original notebook and documents. Do not overwrite them.
+- The notebook contains Google Colab-specific commands, in-memory variables and staged exploratory code. Do NOT execute the entire notebook source export as one Python script. Reconstruct a clean, modular application from verified logic.
+- Do not assume every dataframe saved in the Colab runtime exists as a standalone CSV in this package.
+- The package includes the original notebook, a notebook source export, the experimental evidence ZIP and its extracted evidence tables/figures. The evidence archive explicitly says its row-level prediction CSV is schema-only; do not fabricate row-level predictions.
+- Locate any available source data in the workspace. The notebook describes downloading the World Bank monthly commodity workbook. If internet access is unavailable, report the missing source data and request/provide a supported data import path rather than silently creating synthetic data.
+- Verify all reported metrics by rerunning the supported pipeline where data permits. Never hardcode metrics as model outputs.
+
+RESEARCH SCOPE
+- Six energy benchmarks: Brent crude, US natural gas, European natural gas, Australian coal, South African coal, Japanese LNG.
+- Countries: India, Japan, South Africa.
+- Experimentally evaluated sectors: Agriculture and Manufacturing only. Do not claim Transportation was validated.
+- Original economic panel: 69 country-year observations, 2002–2024; chronological test period 2018–2024. Confirm these details against the notebook/evidence.
+- Original model configurations: Baseline, Exposure-Aware, Synchronisation-Aware, Family-Aware Ridge Regression.
+- Retain original model definitions and results as a separate reproducibility track. Additional experiments must be labelled extensions.
+- The evidence package reports advanced synchronisation/family-aware models did not beat baseline overall. Do not conceal or reverse this result.
+- Definitions differ across analysis stages: six-market score, four-bucket family-balanced monthly score, and three-family annual features. Document each separately; do not merge their meanings.
+- Use training-only thresholds for held-out evaluation. Do not leak test-period information into features or preprocessing.
+
+BUILD GOAL
+Create a clean, modular Python project and Streamlit dashboard named GSR INTELLIGENCE. Prioritise a reproducible data/model pipeline before dashboard styling. Include data validation, market returns and volatility, shock detection, synchronisation, cautious cross-market lead-lag analysis, country exposure, sector analysis, the four original Ridge configurations, controlled feature extensions, chronological backtesting, MAE/RMSE, uncertainty only where defensible, and exportable evidence.
+
+ADDITIONAL EXTENSIONS
+- Add volatility, lagged disruption and cross-market co-occurrence/lead-lag features only when supported by actual data.
+- Correlation/lead-lag association is not proof of causation.
+- Keep feature count controlled because the economic panel is small.
+- Compare models on identical test observations and use time-aware validation where feasible.
+- Do not force extra macroeconomic indicators or extra energy benchmarks if compatible historical data are unavailable.
+- Do not describe intervals as calibrated unless calibrated using a defensible procedure.
+
+TECHNICAL REQUIREMENTS
+- Build app.py, requirements.txt, README.md, src modules, dashboard modules, tests and outputs folders.
+- Do not modify original source artefacts.
+- Avoid executing Colab drive.mount, get_ipython/history calls, notebook shell magics or reliance on notebook in-memory state.
+- Run tests and execute the application. Fix real errors. Clearly report anything blocked by missing source data, dependencies or internet access.
+- The dashboard must display only actual computed results, never placeholder/fabricated values.
+
+Start by auditing this package and the current workspace. Then build and test the clean application. Do not ask unnecessary questions.

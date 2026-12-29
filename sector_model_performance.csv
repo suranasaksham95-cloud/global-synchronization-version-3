@@ -1,0 +1,13 @@
+Study,Sector,Model,Test_Observations,MAE,RMSE
+Synchronisation_Aware_Study,Agriculture,Baseline,21,4.17312,5.71242
+Synchronisation_Aware_Study,Agriculture,Exposure_Aware,21,4.1686,5.69818
+Synchronisation_Aware_Study,Agriculture,Synchronisation_Aware,21,4.14418,5.65719
+Synchronisation_Aware_Study,Manufacturing,Baseline,21,4.13069,5.53418
+Synchronisation_Aware_Study,Manufacturing,Exposure_Aware,21,4.15727,5.46479
+Synchronisation_Aware_Study,Manufacturing,Synchronisation_Aware,21,5.33455,6.67005
+Family_Aware_Study,Agriculture,Baseline,21,4.17312,5.71242
+Family_Aware_Study,Agriculture,Exposure_Aware,21,4.1686,5.69818
+Family_Aware_Study,Agriculture,Family_Aware,21,6.10378,7.84658
+Family_Aware_Study,Manufacturing,Baseline,21,4.13069,5.53418
+Family_Aware_Study,Manufacturing,Exposure_Aware,21,4.15727,5.46479
+Family_Aware_Study,Manufacturing,Family_Aware,21,3.85926,5.41316

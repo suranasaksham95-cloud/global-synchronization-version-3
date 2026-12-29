@@ -1,0 +1,24 @@
+[
+  {
+    "page": 1,
+    "pages": 1,
+    "per_page": "50",
+    "total": 1
+  },
+  [
+    {
+      "id": "NV.SRV.TRAN.KN",
+      "name": "Transportation, storage and communication, value added (constant LCU)",
+      "unit": "",
+      "source": {
+        "id": "11",
+        "value": "Africa Development Indicators"
+      },
+      "sourceNote": "Value added in transport is defined as the value of output of the transport industry less the value of intermediate consumption (intermediate inputs). Transport is a subset of services, comprising transport, storage and communications (ISIC 60-64). Data are in constant local currency.",
+      "sourceOrganization": "World Bank national accounts data, and OECD National Accounts data files.",
+      "topics": [
+        {}
+      ]
+    }
+  ]
+]
